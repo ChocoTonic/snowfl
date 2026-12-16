@@ -3,11 +3,11 @@ name = "snowfl"
 version = "0.4.0"
 description = "An unofficial Python wrapper for the Snowfl API, enabling programmatic torrent searches."
 readme = "README.md"
-requires-python = ">=3.15.2"
+requires-python = ">=3.15.3"
 dependencies = [
     "certifi>=2026.11.20",
     "charset-normalizer>=3.5.3",
-    "idna>=3.20",
+    "idna>=3.22",
     "requests>=2.34.2",
     "urllib3>=2.8.0",
 ]
