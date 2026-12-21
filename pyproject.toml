@@ -9,7 +9,7 @@ dependencies = [
     "charset-normalizer>=3.5.3",
     "idna>=3.22",
     "requests>=2.34.2",
-    "urllib3>=2.8.0",
+    "urllib3>=2.8.1",
 ]
 
 [project.optional-dependencies]
